@@ -9,20 +9,29 @@ body {
 
 .app-container {
   padding: 40px 0;
+  display:flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  
+}
+.logo-div{
+  width:100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  
 }
 
-.logo {
-  width: 120px;
-  margin-bottom: 20px;
-}
+
 
 .search-box {
   background-color: #2b2a33;
   display: flex;
+  flex-direction: row;
   align-items: center;
-  justify-content: center;
-  width: 600px;
-  margin: 0 auto 30px;
+  justify-content: flex-start;
+  width: 40%;
   padding: 10px;
   border-radius: 8px;
 }
@@ -46,9 +55,9 @@ body {
 .recently-used {
   display: flex;
   justify-content: center;
-  gap: 15px;
+  gap: 50px;
   flex-wrap: wrap;
-  margin: 20px 0 40px;
+  margin: 45px 0 65px;
 }
 
 .recently-used button {
